@@ -1,13 +1,13 @@
 {
   "format": "AUMI_MANUFACTURER_FEED_V1",
-  "revision": "2026-11-04.1",
-  "published_at": "2026-11-04T14:17:00+01:00",
-  "title": "AUMI Herstellerdaten – Beltone Illuminate CIC, ReSound Sensia CIC, Oticon Own SI IIC/CIC",
-  "note": "12 neu aufgenommene Im-Ohr-Geräte: offizielle Herstellerfeatures, Batteriebetrieb, Bauformhinweise und Konnektivitätsgrenzen aktualisiert. Bestehende Aumann-VKs, Sterneklassen, Aktionen und Bilder bleiben unverändert. Alle anderen 79 Herstellerdaten-Einträge bleiben erhalten.",
+  "revision": "2026-12-15.1",
+  "published_at": "2026-12-15T13:58:00+01:00",
+  "title": "AUMI Herstellerdaten – Starkey Omega AI+ 24/20/16 ergänzt",
+  "note": "Neu: 12 Starkey-Omega-AI+-Einträge mit offiziellen, bauform-/technikstufenspezifischen technischen Informationen. Keine Aktualisierung von lokalen Preisen, Sterneklassen, Produkttiteln, Aktivstatus oder Bildern; Phonak/Signia nicht enthalten.",
   "payload": {
     "format": "AUMI_PRODUCT_UPDATE_V1",
-    "created_at": "2026-11-04T14:17:00+01:00",
-    "note": "Herstellerdaten-Abgleich für 12 CIC/IIC-Modelle; keine Produktneuanlage und keine Änderung von Aumann-Preisen oder Leistungsklassen.",
+    "created_at": "2026-12-15T13:58:00+01:00",
+    "note": "Starkey Omega AI+ technische Herstellerpflege; 12 Produktmatches, keine Neuanlage, keine betriebsinternen Preise oder Sterneklassen.",
     "products": [
       {
         "match": {
@@ -4349,6 +4349,516 @@
           "tv": false,
           "power": "Batterie",
           "charger": false
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 24 mRIC R*"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/mric-r",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – mRIC R* / 24",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/mric-r",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: maximale Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: Always-on / automatisch und per App steuerbar (Technikstufe 24)",
+            "DNN-360-Umgebungs- und Richtungsverarbeitung: umfangreichste Ausprägung der Serie",
+            "Wiederaufladbares mRIC mit externem Hörer (SnapFit 2.0)",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Wasserschutz gemäß Herstellerangaben bis 1 m; genaue Nutzungsbedingungen beachten",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 24 mRIC R*",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor maximal, Edge Mode Always-on / automatisch",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Akku",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 24; Funktionsumfang bauformabhängig",
+            "ip": "Wasserschutz nach Starkey-Herstellerangaben"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 20 mRIC R*"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/mric-r",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – mRIC R* / 20",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/mric-r",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung und Personalisierung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "Wiederaufladbares mRIC mit externem Hörer (SnapFit 2.0)",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Wasserschutz gemäß Herstellerangaben bis 1 m; genaue Nutzungsbedingungen beachten",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 20 mRIC R*",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (20)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Akku",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 20; Funktionsumfang bauformabhängig",
+            "ip": "Wasserschutz nach Starkey-Herstellerangaben"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 16 mRIC R*"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/mric-r",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – mRIC R* / 16",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/mric-r",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "Wiederaufladbares mRIC mit externem Hörer (SnapFit 2.0)",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Wasserschutz gemäß Herstellerangaben bis 1 m; genaue Nutzungsbedingungen beachten",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 16 mRIC R*",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (16)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Akku",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 16; Funktionsumfang bauformabhängig",
+            "ip": "Wasserschutz nach Starkey-Herstellerangaben"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 24 RIC 312"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/ric-312",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – RIC 312 / 24",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/ric-312",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: maximale Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: Always-on / automatisch und per App steuerbar (Technikstufe 24)",
+            "DNN-360-Umgebungs- und Richtungsverarbeitung: umfangreichste Ausprägung der Serie",
+            "RIC-Bauform mit Zink-Luft-Batterie Typ 312; kein Akkuladegerät erforderlich",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Kompatibel mit externem Hörer; Auswahl des Hörers beeinflusst akustischen Anpassbereich",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 24 RIC 312",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor maximal, Edge Mode Always-on / automatisch",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Batterie 312",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 24; Funktionsumfang bauformabhängig",
+            "ip": "Schutzklasse modellabhängig – Datenblatt beachten"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 20 RIC 312"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/ric-312",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – RIC 312 / 20",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/ric-312",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung und Personalisierung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "RIC-Bauform mit Zink-Luft-Batterie Typ 312; kein Akkuladegerät erforderlich",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Kompatibel mit externem Hörer; Auswahl des Hörers beeinflusst akustischen Anpassbereich",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 20 RIC 312",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (20)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Batterie 312",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 20; Funktionsumfang bauformabhängig",
+            "ip": "Schutzklasse modellabhängig – Datenblatt beachten"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 16 RIC 312"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/ric-312",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – RIC 312 / 16",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/ric-312",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "RIC-Bauform mit Zink-Luft-Batterie Typ 312; kein Akkuladegerät erforderlich",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Kompatibel mit externem Hörer; Auswahl des Hörers beeinflusst akustischen Anpassbereich",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 16 RIC 312",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (16)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Batterie 312",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 16; Funktionsumfang bauformabhängig",
+            "ip": "Schutzklasse modellabhängig – Datenblatt beachten"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 24 ITC R / ITE R"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/itc-r",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – ITC R / ITE R / 24",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/itc-r",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: maximale Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: Always-on / automatisch und per App steuerbar (Technikstufe 24)",
+            "DNN-360-Umgebungs- und Richtungsverarbeitung: umfangreichste Ausprägung der Serie",
+            "Maßgefertigtes Im-Ohr-Hörsystem als ITC R oder ITE R",
+            "Wiederaufladbar; unterschiedliche Gehäusegröße und Anpassbereiche je Variante",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Wasserschutz gemäß Herstellerangaben bis 1 m; genaue Nutzungsbedingungen beachten",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 24 ITC R / ITE R",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor maximal, Edge Mode Always-on / automatisch",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Akku",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 24; Funktionsumfang bauformabhängig",
+            "ip": "Wasserschutz nach Starkey-Herstellerangaben"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 20 ITC R / ITE R"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/itc-r",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – ITC R / ITE R / 20",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/itc-r",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung und Personalisierung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "Maßgefertigtes Im-Ohr-Hörsystem als ITC R oder ITE R",
+            "Wiederaufladbar; unterschiedliche Gehäusegröße und Anpassbereiche je Variante",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Wasserschutz gemäß Herstellerangaben bis 1 m; genaue Nutzungsbedingungen beachten",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 20 ITC R / ITE R",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (20)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Akku",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 20; Funktionsumfang bauformabhängig",
+            "ip": "Wasserschutz nach Starkey-Herstellerangaben"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 16 ITC R / ITE R"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/itc-r",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – ITC R / ITE R / 16",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/itc-r",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "Maßgefertigtes Im-Ohr-Hörsystem als ITC R oder ITE R",
+            "Wiederaufladbar; unterschiedliche Gehäusegröße und Anpassbereiche je Variante",
+            "Bluetooth LE Audio; Auracast Assistant (kompatible Sender und Endgeräte vorausgesetzt)",
+            "Wasserschutz gemäß Herstellerangaben bis 1 m; genaue Nutzungsbedingungen beachten",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 16 ITC R / ITE R",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (16)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Akku",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 16; Funktionsumfang bauformabhängig",
+            "ip": "Wasserschutz nach Starkey-Herstellerangaben"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 24 CIC"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/cic",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – CIC / 24",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/cic",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: maximale Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: Always-on / automatisch und per App steuerbar (Technikstufe 24)",
+            "DNN-360-Umgebungs- und Richtungsverarbeitung: umfangreichste Ausprägung der Serie",
+            "Maßgefertigtes CIC-Hörsystem (Completely-in-Canal)",
+            "Kabellose CIC-Variante der Omega-AI+-Familie; nicht mit CIC NW/IIC NW verwechseln",
+            "Batteriebetrieben; modellgenaue Batteriekonfiguration vor Bestellung prüfen",
+            "Bluetooth LE Audio und Auracast Assistant bei kompatibler Funkvariante; keine Aussagen zu nicht-drahtlosen NW-Modellen übertragen",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 24 CIC",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor maximal, Edge Mode Always-on / automatisch",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Batterie",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 24; Funktionsumfang bauformabhängig",
+            "ip": "Schutzklasse modellabhängig – Datenblatt beachten"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 20 CIC"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/cic",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – CIC / 20",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/cic",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung und Personalisierung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "Maßgefertigtes CIC-Hörsystem (Completely-in-Canal)",
+            "Kabellose CIC-Variante der Omega-AI+-Familie; nicht mit CIC NW/IIC NW verwechseln",
+            "Batteriebetrieben; modellgenaue Batteriekonfiguration vor Bestellung prüfen",
+            "Bluetooth LE Audio und Auracast Assistant bei kompatibler Funkvariante; keine Aussagen zu nicht-drahtlosen NW-Modellen übertragen",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 20 CIC",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (20)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Batterie",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 20; Funktionsumfang bauformabhängig",
+            "ip": "Schutzklasse modellabhängig – Datenblatt beachten"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
+        }
+      },
+      {
+        "match": {
+          "manufacturer": "Starkey",
+          "name": "Omega AI + 16 CIC"
+        },
+        "technical_data": {
+          "status": "Herstellerabgleich Omega AI+; Bauform und Technikstufe berücksichtigt (AUMI-Technikdaten, keine Preis-/Stammdatenänderung)",
+          "verified_date": "15.12.2026",
+          "link_verified_date": "15.12.2026",
+          "product_locale": "de-DE",
+          "product_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/cic",
+          "datasheet_label": "Starkey Omega AI+ – offizielle Portfolio-/Technikstufen-Übersicht",
+          "datasheet_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf",
+          "source_title": "StarkeyPro Omega AI+ – CIC / 16",
+          "source_url": "https://www.starkeypro.com/products/hearing-aids/omega-ai-plus/cic",
+          "features": [
+            "Omega AI+ (2026): G4 Gen AI Neuro Processor und DNN Dual Compressor",
+            "DNN Dual Compressor: mild-Ausprägung gemäß Hersteller-Vergleich",
+            "Edge Mode: App-Steuerung; kein Always-on-Automatikmodus wie bei 24",
+            "DNN-360-Richtungsverarbeitung und Störgeräuschmanagement abhängig von Technikstufe und Bauform",
+            "Maßgefertigtes CIC-Hörsystem (Completely-in-Canal)",
+            "Kabellose CIC-Variante der Omega-AI+-Familie; nicht mit CIC NW/IIC NW verwechseln",
+            "Batteriebetrieben; modellgenaue Batteriekonfiguration vor Bestellung prüfen",
+            "Bluetooth LE Audio und Auracast Assistant bei kompatibler Funkvariante; keine Aussagen zu nicht-drahtlosen NW-Modellen übertragen",
+            "My Starkey App und Starkey-Funkzubehör: konkrete Verfügbarkeit, Smartphone- und Softwarekompatibilität nach Herstellerliste prüfen",
+            "Aumann-Sterneklasse und Verkaufspreis sind betriebliche Daten und werden durch Herstellerupdates nicht verändert."
+          ],
+          "comparison": {
+            "n": "Starkey Omega AI+ 16 CIC",
+            "p": "G4 Gen AI Neuro Processor / DNN Dual Compressor",
+            "ai": "DNN Dual Compressor mild, Edge Mode per App (16)",
+            "bt": "Bluetooth LE Audio (Funkvariante)",
+            "ac": "Starkey Auracast Assistant (kompatible Infrastruktur)",
+            "ba": "Batterie",
+            "ap": "My Starkey (geräteabhängig)",
+            "st": "Omega AI+ Technikstufe 16; Funktionsumfang bauformabhängig",
+            "ip": "Schutzklasse modellabhängig – Datenblatt beachten"
+          },
+          "fitting_range_status": "Modellspezifische Anpassbereichsgrafik in Herstellerunterlagen; nicht aus Sterneklasse ableiten",
+          "fitting_range_note": "Keine pauschale dB-Grenze. Hersteller-Fitting-Range passend zum Hörer/Gehäuse auswählen.",
+          "fitting_range_url": "https://cdn.mediavalet.com/usil/starkeyhearingtech/eYCcM5owvUml3IXrIDWXVg/7Ex6fu0qp0eLaacNkDSO5w/Original/Starkey%20Product%20Portfolio%20Guide%20-%20LE%20Adapter.pdf"
         }
       }
     ]
