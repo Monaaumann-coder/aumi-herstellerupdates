@@ -1,13 +1,13 @@
 {
   "format": "AUMI_MANUFACTURER_FEED_V1",
-  "revision": "2026-12-15.1",
+  "revision": "2026-12-15.2",
   "published_at": "2026-12-15T13:58:00+01:00",
-  "title": "AUMI Herstellerdaten – Starkey Omega AI+ 24/20/16 ergänzt",
-  "note": "Neu: 12 Starkey-Omega-AI+-Einträge mit offiziellen, bauform-/technikstufenspezifischen technischen Informationen. Keine Aktualisierung von lokalen Preisen, Sterneklassen, Produkttiteln, Aktivstatus oder Bildern; Phonak/Signia nicht enthalten.",
+  "title": "AUMI Herstellerupdate – Starkey Omega AI+ sowie Oticon Reveal und Widex Allure AI RIC",
+  "note": "Seit 2026-11-04.1: 12 Starkey Omega AI+ Modelle neu im Herstellerfeed. Zusätzlich 4 Oticon Reveal (Streaming Comfort, Sound Enhancer) und 2 Widex Allure AI RIC (Clarity Boost/L-RNN) mit Herstellerdetails aktualisiert. Keine Änderung von VK, Sterneklasse, Produktbild, Aktivstatus oder Aktionen. Phonak/Signia ausgeschlossen.",
   "payload": {
     "format": "AUMI_PRODUCT_UPDATE_V1",
     "created_at": "2026-12-15T13:58:00+01:00",
-    "note": "Starkey Omega AI+ technische Herstellerpflege; 12 Produktmatches, keine Neuanlage, keine betriebsinternen Preise oder Sterneklassen.",
+    "note": "Aktualisierte technische Herstellerdaten: 12 Starkey Omega AI+ plus 6 bestehende Oticon/Widex-Einträge seit letzter installierter Revision. Keine Änderung interner Aumann-Produkt- und Preisdaten.",
     "products": [
       {
         "match": {
@@ -17,7 +17,7 @@
         },
         "technical_data": {
           "status": "Verifiziertes Hersteller-Datenblatt – deutsche technische Produktinformation Reveal miniRITE R, geprüft 23.09.2026",
-          "verified_date": "23.09.2026",
+          "verified_date": "15.12.2026",
           "link_verified_date": "23.09.2026",
           "product_locale": "de-DE",
           "product_url": "https://www.oticon.de/products/951178",
@@ -44,7 +44,10 @@
             "Freihändig kommunizieren",
             "Oticon Companion",
             "TV Adapter 3.0",
-            "Akku: erwartete Betriebszeit 24 h"
+            "Akku: erwartete Betriebszeit 24 h",
+            "Streaming Comfort: eigener Streaming-Pfad mit adaptiver Reduktion des Mikrofonanteils in lauteren Umgebungen (Oticon-Reveal-Plattform; Nutzung abhängig von Anpassung)",
+            "Sound Enhancer: drei über Oticon Genie 2 einstellbare Klangprofile für dynamische Klangdetails im Hauptsprachbereich 1–4 kHz (Umfang technikstufenabhängig)",
+            "Herstellerseitig bestätigte Funkstandards: MFi, ASHA und Bluetooth LE Audio; Smartphone-Kompatibilität geräteabhängig"
           ],
           "comparison": {
             "n": "Oticon Reveal 1",
@@ -92,7 +95,9 @@
           ],
           "fitting_range_note": "Verifizierte Hersteller-Anpassbereiche im Reveal-Datenblatt.",
           "fitting_range_status": "Verifizierte Hersteller-Fitting-Range verfügbar",
-          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf"
+          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf",
+          "platform_feature_note": "Ergänzende Herstellerinformationen aus Oticon-Fachpresse vom 20.11.2026. Plattformmerkmale nicht als identischer Umfang bei jeder Technikstufe oder Bauform verstehen. Genie 2 2026.2 unterstützt Oticon Reveal; Anpasssoftware-Updates werden nicht über AUMI installiert.",
+          "platform_feature_source": "https://www.oticon.de/about-us/press-de/2026/2026-23"
         },
         "product_updates": {
           "bluetooth": true,
@@ -109,7 +114,7 @@
         },
         "technical_data": {
           "status": "Verifiziertes Hersteller-Datenblatt – deutsche technische Produktinformation Reveal miniRITE R, geprüft 23.09.2026",
-          "verified_date": "23.09.2026",
+          "verified_date": "15.12.2026",
           "link_verified_date": "23.09.2026",
           "product_locale": "de-DE",
           "product_url": "https://www.oticon.de/products/951178",
@@ -136,7 +141,10 @@
             "Freihändig kommunizieren",
             "Oticon Companion",
             "TV Adapter 3.0",
-            "Akku: erwartete Betriebszeit 24 h"
+            "Akku: erwartete Betriebszeit 24 h",
+            "Streaming Comfort: eigener Streaming-Pfad mit adaptiver Reduktion des Mikrofonanteils in lauteren Umgebungen (Oticon-Reveal-Plattform; Nutzung abhängig von Anpassung)",
+            "Sound Enhancer: drei über Oticon Genie 2 einstellbare Klangprofile für dynamische Klangdetails im Hauptsprachbereich 1–4 kHz (Umfang technikstufenabhängig)",
+            "Herstellerseitig bestätigte Funkstandards: MFi, ASHA und Bluetooth LE Audio; Smartphone-Kompatibilität geräteabhängig"
           ],
           "comparison": {
             "n": "Oticon Reveal 2",
@@ -184,7 +192,9 @@
           ],
           "fitting_range_note": "Verifizierte Hersteller-Anpassbereiche im Reveal-Datenblatt.",
           "fitting_range_status": "Verifizierte Hersteller-Fitting-Range verfügbar",
-          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf"
+          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf",
+          "platform_feature_note": "Ergänzende Herstellerinformationen aus Oticon-Fachpresse vom 20.11.2026. Plattformmerkmale nicht als identischer Umfang bei jeder Technikstufe oder Bauform verstehen. Genie 2 2026.2 unterstützt Oticon Reveal; Anpasssoftware-Updates werden nicht über AUMI installiert.",
+          "platform_feature_source": "https://www.oticon.de/about-us/press-de/2026/2026-23"
         },
         "product_updates": {
           "bluetooth": true,
@@ -201,7 +211,7 @@
         },
         "technical_data": {
           "status": "Verifiziertes Hersteller-Datenblatt – deutsche technische Produktinformation Reveal miniRITE R, geprüft 23.09.2026",
-          "verified_date": "23.09.2026",
+          "verified_date": "15.12.2026",
           "link_verified_date": "23.09.2026",
           "product_locale": "de-DE",
           "product_url": "https://www.oticon.de/products/951178",
@@ -226,7 +236,10 @@
             "Freihändig kommunizieren",
             "Oticon Companion",
             "TV Adapter 3.0",
-            "Akku: erwartete Betriebszeit 24 h"
+            "Akku: erwartete Betriebszeit 24 h",
+            "Streaming Comfort: eigener Streaming-Pfad mit adaptiver Reduktion des Mikrofonanteils in lauteren Umgebungen (Oticon-Reveal-Plattform; Nutzung abhängig von Anpassung)",
+            "Sound Enhancer: drei über Oticon Genie 2 einstellbare Klangprofile für dynamische Klangdetails im Hauptsprachbereich 1–4 kHz (Umfang technikstufenabhängig)",
+            "Herstellerseitig bestätigte Funkstandards: MFi, ASHA und Bluetooth LE Audio; Smartphone-Kompatibilität geräteabhängig"
           ],
           "comparison": {
             "n": "Oticon Reveal 3",
@@ -274,7 +287,9 @@
           ],
           "fitting_range_note": "Verifizierte Hersteller-Anpassbereiche im Reveal-Datenblatt.",
           "fitting_range_status": "Verifizierte Hersteller-Fitting-Range verfügbar",
-          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf"
+          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf",
+          "platform_feature_note": "Ergänzende Herstellerinformationen aus Oticon-Fachpresse vom 20.11.2026. Plattformmerkmale nicht als identischer Umfang bei jeder Technikstufe oder Bauform verstehen. Genie 2 2026.2 unterstützt Oticon Reveal; Anpasssoftware-Updates werden nicht über AUMI installiert.",
+          "platform_feature_source": "https://www.oticon.de/about-us/press-de/2026/2026-23"
         },
         "product_updates": {
           "bluetooth": true,
@@ -291,7 +306,7 @@
         },
         "technical_data": {
           "status": "Verifiziertes Hersteller-Datenblatt – deutsche technische Produktinformation Reveal miniRITE R, geprüft 23.09.2026",
-          "verified_date": "23.09.2026",
+          "verified_date": "15.12.2026",
           "link_verified_date": "23.09.2026",
           "product_locale": "de-DE",
           "product_url": "https://www.oticon.de/products/951178",
@@ -314,7 +329,10 @@
             "Freihändig kommunizieren",
             "Oticon Companion",
             "TV Adapter 3.0",
-            "Akku: erwartete Betriebszeit 24 h"
+            "Akku: erwartete Betriebszeit 24 h",
+            "Streaming Comfort: eigener Streaming-Pfad mit adaptiver Reduktion des Mikrofonanteils in lauteren Umgebungen (Oticon-Reveal-Plattform; Nutzung abhängig von Anpassung)",
+            "Sound Enhancer: drei über Oticon Genie 2 einstellbare Klangprofile für dynamische Klangdetails im Hauptsprachbereich 1–4 kHz (Umfang technikstufenabhängig)",
+            "Herstellerseitig bestätigte Funkstandards: MFi, ASHA und Bluetooth LE Audio; Smartphone-Kompatibilität geräteabhängig"
           ],
           "comparison": {
             "n": "Oticon Reveal 4",
@@ -362,7 +380,9 @@
           ],
           "fitting_range_note": "Verifizierte Hersteller-Anpassbereiche im Reveal-Datenblatt.",
           "fitting_range_status": "Verifizierte Hersteller-Fitting-Range verfügbar",
-          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf"
+          "fitting_range_url": "https://damcdn.demant.com/d626af2e-4f42-452d-8191-b45600fef810/300961DE_TD_OT_Reveal_MNR_R_26_2_Original%20file.pdf",
+          "platform_feature_note": "Ergänzende Herstellerinformationen aus Oticon-Fachpresse vom 20.11.2026. Plattformmerkmale nicht als identischer Umfang bei jeder Technikstufe oder Bauform verstehen. Genie 2 2026.2 unterstützt Oticon Reveal; Anpasssoftware-Updates werden nicht über AUMI installiert.",
+          "platform_feature_source": "https://www.oticon.de/about-us/press-de/2026/2026-23"
         },
         "product_updates": {
           "bluetooth": true,
@@ -473,7 +493,7 @@
         },
         "technical_data": {
           "status": "Herstellerdaten am 23.09.2026 gegen aktuelle offizielle Produkt-/Supportunterlagen geprüft",
-          "verified_date": "23.09.2026",
+          "verified_date": "15.12.2026",
           "link_verified_date": "23.09.2026",
           "product_locale": "de-DE",
           "product_url": "https://www.widexpro.com/de-de/produkte/allure/ai-ric-r-d/",
@@ -492,7 +512,10 @@
             "Widex Allure App mit KI-Sound-Assistenten",
             "Bluetooth Direktstreaming / LE Audio",
             "TV Play 2",
-            "Stärke: Natürlicher Klang als Basis, zusätzliche KI-Sprachklarheit auf Knopfdruck"
+            "Stärke: Natürlicher Klang als Basis, zusätzliche KI-Sprachklarheit auf Knopfdruck",
+            "Clarity Boost: audio-spezifisches L-RNN auf separatem KI-Coprozessor, trainiert mit Large Audio Foundation Model (LAFM)",
+            "Clarity Boost auf Wunsch aktivierbar per Hörsystemtaster, Widex RC-DEX oder Widex Allure App",
+            "Akku laut Hersteller: bis zu 36 h ohne Streaming/KI bzw. bis zu 32 h bei 5 h Streaming/KI (abhängig von Anwendung)"
           ],
           "comparison": {
             "n": "Widex Allure AI RIC",
@@ -510,7 +533,9 @@
             "tv": "Widex TV Play 2",
             "st": "Natürlicher Widex-Klang im Alltag; Clarity Boost liefert bei Bedarf zusätzliche Sprachklarheit im Störlärm",
             "ip": "modellabhängig"
-          }
+          },
+          "platform_feature_note": "Neue Herstellerdetails für Widex Allure AI RIC R D mit Clarity Boost, geprüft 15.12.2026. Nur AI-RIC-Variante; nicht auf alle Widex-Allure-Bauformen übertragen.",
+          "platform_feature_source": "https://www.widexpro.com/de-de/produkte/allure/ai-ric-r-d/"
         }
       },
       {
@@ -662,7 +687,7 @@
         },
         "technical_data": {
           "status": "Herstellerdaten am 23.09.2026 gegen aktuelle offizielle Produkt-/Supportunterlagen geprüft",
-          "verified_date": "23.09.2026",
+          "verified_date": "15.12.2026",
           "link_verified_date": "23.09.2026",
           "product_locale": "de-DE",
           "product_url": "https://www.widexpro.com/de-de/produkte/allure/ai-ric-r-d/",
@@ -681,7 +706,10 @@
             "Widex Allure App mit KI-Sound-Assistenten",
             "Bluetooth Direktstreaming / LE Audio",
             "TV Play 2",
-            "Stärke: Natürlicher Klang als Basis, zusätzliche KI-Sprachklarheit auf Knopfdruck"
+            "Stärke: Natürlicher Klang als Basis, zusätzliche KI-Sprachklarheit auf Knopfdruck",
+            "Clarity Boost: audio-spezifisches L-RNN auf separatem KI-Coprozessor, trainiert mit Large Audio Foundation Model (LAFM)",
+            "Clarity Boost auf Wunsch aktivierbar per Hörsystemtaster, Widex RC-DEX oder Widex Allure App",
+            "Akku laut Hersteller: bis zu 36 h ohne Streaming/KI bzw. bis zu 32 h bei 5 h Streaming/KI (abhängig von Anwendung)"
           ],
           "comparison": {
             "n": "Widex Allure AI RIC",
@@ -699,7 +727,9 @@
             "tv": "Widex TV Play 2",
             "st": "Natürlicher Widex-Klang im Alltag; Clarity Boost liefert bei Bedarf zusätzliche Sprachklarheit im Störlärm",
             "ip": "modellabhängig"
-          }
+          },
+          "platform_feature_note": "Neue Herstellerdetails für Widex Allure AI RIC R D mit Clarity Boost, geprüft 15.12.2026. Nur AI-RIC-Variante; nicht auf alle Widex-Allure-Bauformen übertragen.",
+          "platform_feature_source": "https://www.widexpro.com/de-de/produkte/allure/ai-ric-r-d/"
         }
       },
       {
